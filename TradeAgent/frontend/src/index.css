@@ -1,0 +1,67 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  overscroll-behavior-y: contain;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* Mobile-safe viewport with notch support */
+@supports (padding: env(safe-area-inset-left)) {
+  body {
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+}
+
+@media (max-width: 600px) {
+  .MuiTableContainer-root {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  .MuiButton-root {
+    min-height: 44px;
+  }
+
+  /* Ensure main content has proper bottom padding for bottom nav */
+  main {
+    padding-bottom: calc(88px + env(safe-area-inset-bottom)) !important;
+  }
+
+  /* Mobile-friendly form inputs */
+  .MuiOutlinedInput-root {
+    min-height: 48px !important;
+  }
+
+  /* Prevent horizontal scroll */
+  .MuiPaper-root {
+    max-width: 100% !important;
+    overflow-x: hidden;
+  }
+
+  /* Larger touch targets */
+  a {
+    padding: 12px 16px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "TradeAgent AI",
+  "short_name": "TradeAgent",
+  "description": "AI-powered procurement intelligence platform for electricians and suppliers",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080E1C",
+  "theme_color": "#3978F6",
+  "orientation": "portrait",
+  "scope": "/",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

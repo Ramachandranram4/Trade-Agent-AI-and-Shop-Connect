@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#F7FFFD"/>
+  <rect x="76" y="76" width="360" height="360" rx="82" fill="#0F766E"/>
+  <path d="M152 182h208v52H152zm32 52h144v122H184z" fill="#FFFFFF"/>
+  <path d="M205 256h102v45H205z" fill="#14B8A6"/>
+  <circle cx="256" cy="145" r="24" fill="#67E8F9"/>
+  <text x="256" y="405" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="38" font-weight="700">SHOPCONNECT</text>
+</svg>

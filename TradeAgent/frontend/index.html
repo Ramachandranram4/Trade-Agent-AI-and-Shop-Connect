@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/pwa-192x192.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#080E1C" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#1A6FA8" media="(prefers-color-scheme: light)" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="TradeAgent AI" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="description" content="AI-powered procurement intelligence platform for electricians and suppliers" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>TradeAgent AI</title>
+    <!-- PWA Install Prompt -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/pwa-192x192.png" />
+
+    <!-- Performance: preconnect to external domains -->
+    <link rel="preconnect" href="https://accounts.google.com" />
+    <link rel="preconnect" href="https://oauth2.googleapis.com" />
+    <link rel="preconnect" href="https://generativelanguage.googleapis.com" />
+    <link rel="dns-prefetch" href="https://generativelanguage.googleapis.com" />
+
+    <!-- Google Identity Services — loaded async so it never blocks render -->
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
